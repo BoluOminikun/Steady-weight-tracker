@@ -1,0 +1,16 @@
+{
+  "name": "Steady \u2014 Personal Weight Tracker",
+  "short_name": "Steady",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f7f3",
+  "theme_color": "#17251f",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
